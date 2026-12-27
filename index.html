@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GigaByte Bot</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #1e1f22; color: #f2f3f5; max-width: 600px; margin: auto; padding: 24px; text-align: center; }
+  .button { display: inline-block; background: #5865f2; color: #fff; padding: 12px 24px; border-radius: 8px; text-decoration: none; }
+  li { list-style: none; background: #2b2d31; margin: 8px 0; padding: 12px; border-radius: 8px; text-align: left; }
+  ul { padding: 0; }
+</style>
+</head>
+<body>
+  <h1>GigaByte</h1>
+  <p>Random profile pictures, games and more.</p>
+  <a class="button" id="invite" href="#">Add to Server</a>
+  <h2>Commands</h2>
+  <ul>
+    <li><b>/help</b> Show the help menu</li>
+    <li><b>/pfp</b> Random profile picture</li>
+    <li><b>/rps</b> Rock paper scissors</li>
+    <li><b>/botstatus</b> Info about the bot</li>
+    <li><b>/iplookup</b> Info about an IP address</li>
+    <li><b>/members</b> Count people and bots</li>
+    <li><b>/status</b> See if a member is online</li>
+    <li><b>/lastmessage</b> Show the latest message</li>
+    <li><b>/ban</b> Ban a member (moderators)</li>
+  </ul>
+  <script>
+    // Put your Application ID between the quotes
+    const APPLICATION_ID = 'YOUR_APPLICATION_ID';
+    // permissions: View Channel, Send Messages, Embed Links, Read History, Ban Members
+    document.getElementById('invite').href =
+      'https://discord.com/oauth2/authorize?client_id=' + APPLICATION_ID +
+      '&scope=bot+applications.commands&permissions=' + (4 + 1024 + 2048 + 16384 + 65536);
+  </script>
+</body>
+</html>
